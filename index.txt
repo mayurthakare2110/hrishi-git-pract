@@ -1,1 +1,2 @@
-welcome
+My First Git Repo
+This is a Git practical session.
